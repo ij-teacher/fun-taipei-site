@@ -50,9 +50,9 @@ for (const section of sections) {
     fieldset.className = "question";
     fieldset.innerHTML = `
       <legend>${q}. ${question}</legend>
-      <div class="scale-labels"><span>非常不同意</span><span>非常同意</span></div>
+      <div class="scale-labels"><span>非常同意</span><span>非常不同意</span></div>
       <div class="scale">
-        ${[1,2,3,4,5].map(value => `<label><input type="radio" name="q${q}" value="${value}" required><span>${value}</span></label>`).join("")}
+        ${[5, 4, 3, 2, 1].map(value => `<label><input type="radio" name="q${q}" value="${value}" required><span>${value}</span></label>`).join("")}
       </div>`;
     panel.appendChild(fieldset);
   });
