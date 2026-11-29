@@ -13,7 +13,6 @@
       <div>
         <p class="eyebrow">約 3 分鐘 · 不記名問卷</p>
         <h1>華語學習網站<br>使用意見問卷</h1>
-        <p class="subtitle">Chinese Learning Website Feedback Survey</p>
         <p class="intro">你好！這份問卷想了解你使用華語學習網站的想法。你的意見可以幫助我們把網站做得更好。</p>
       </div>
       <aside class="hero-qr" aria-label="問卷 QR Code">
@@ -25,44 +24,18 @@
   </header>
 
   <main>
-    <div class="progress-wrap" aria-label="作答進度">
-      <div class="progress-copy"><span>必答題進度</span><strong id="progressText">0 / 13</strong></div>
-      <div class="progress-track"><span id="progressBar"></span></div>
-    </div>
-
-    <form id="surveyForm" novalidate>
-      <div id="questionSections"></div>
-
-      <section class="panel" aria-labelledby="improvement-heading">
-        <div class="section-heading">
-          <span>04</span>
-          <div><h2 id="improvement-heading">改善建議</h2><p>第 14 題，可複選，也可以不選。</p></div>
-        </div>
-        <fieldset class="improvement-options">
-          <legend>14. 你覺得網站哪裡需要改善？（可複選）</legend>
-          <label><input type="checkbox" name="improvements" value="mobile"><span>手機畫面需要更容易操作。</span></label>
-          <label><input type="checkbox" name="improvements" value="visual"><span>字體需要放大，或顏色需要調整。</span></label>
-          <label><input type="checkbox" name="improvements" value="explanation"><span>寫錯時，需要更多解釋與說明。</span></label>
-          <label><input type="checkbox" name="improvements" value="paper"><span>我覺得紙本講義的學習效果比較好。</span></label>
-        </fieldset>
-      </section>
-
-      <input class="honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <p class="form-error" id="formError" role="alert" aria-live="polite"></p>
-      <button class="submit-button" type="submit">送出問卷</button>
-      <p class="privacy-note">問卷不收集姓名、電子郵件或學號。</p>
-    </form>
-
-    <section class="success" id="success" hidden aria-live="polite">
-      <div class="success-mark">✓</div>
-      <h2>謝謝你的意見！</h2>
-      <p>你的回答已經送出，可以關閉這個頁面。</p>
-    </section>
+    <p class="privacy-note">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSeliV-RpCVbJoA4U3rno5GHO4qjjzxnf0xAIu-Am45HcilsEQ/viewform" target="_blank" rel="noopener">在新分頁開啟問卷</a>
+    </p>
+    <iframe
+      title="華語學習網站使用意見問卷"
+      src="https://docs.google.com/forms/d/e/1FAIpQLSeliV-RpCVbJoA4U3rno5GHO4qjjzxnf0xAIu-Am45HcilsEQ/viewform?embedded=true"
+      style="display: block; width: 100%; height: 85vh; min-height: 480px; border: 0;"
+    ></iframe>
   </main>
 
   <footer>
     <span>華語教學網站研究</span>
   </footer>
-  <script src="./app.js?v=20261128-1" defer></script>
 </body>
 </html>
